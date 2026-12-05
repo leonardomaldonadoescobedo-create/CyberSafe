@@ -6,6 +6,7 @@
 ![Status](https://img.shields.io/badge/Status-Active%20Development-green)
 ![Focus](https://img.shields.io/badge/Focus-AI%20Security-red)
 ![Version](https://img.shields.io/badge/Version-0.5.0-orange)
+![License](https://img.shields.io/badge/License-Apache%202.0-lightgrey)
 
 **CyberSafe** is a Python-based cybersecurity toolkit developed as a Command-Line Interface (CLI) application.
 
@@ -274,3 +275,9 @@ The long-term vision is to evolve this educational foundation into a modular def
 ---
 
 ### CyberSafe — Learning, Building & Securing.
+
+---
+
+## 📄 License
+
+This project is licensed under the **Apache License 2.0** — see the [LICENSE](LICENSE) file for details.
